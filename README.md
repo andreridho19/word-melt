@@ -43,15 +43,39 @@ resources, thousands, greetings, certainly, secretary, sparkling, starting`.
 
 ## How to run
 
-Open `index.html` in any browser. That's it — no server, no install, no network.
+**Play it:** serve the `game/` folder with any static file server (or just open
+`game/index.html` in a browser). No build step, no install, no network.
 The end screen shows your full melt cascade, total score and longest chain;
 your best score and best chain are remembered between visits.
 
+**Hand it in (make.fun):** from the repository root,
+
+```
+MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+`main.ts` (Node 22, standard library only) copies `game/` and `screenshots/`
+into the output directory (`/output` when `MAKEFUN_OUTPUT_DIR` is unset) and
+writes `dossier.json` there with the vendored dossier library. If the entry
+breaks a hand-in rule, it prints every problem it finds and exits 1 instead.
+
+## Repository layout
+
+```
+main.ts                  the hand-in program described above
+game/index.html          the whole game — one self-contained HTML file
+screenshots/             3 stills of the real game (start, mid-run, end screen);
+                         the first by name is the cover
+vendor/makefun-game.ts   the make.fun dossier library, vendored unchanged
+.makefun/owner.json      the wallet claim file for this entry
+LICENSE                  MIT
+```
+
 ## Tech notes
 
-- **One single HTML file** (~216 KB), zero dependencies: no external fonts, images,
-  scripts or CDN links — everything (CSS, JS, data) is inline, so it works fully
-  offline, even in airplane mode.
+- **One single HTML file** (`game/index.html`, ~216 KB), zero dependencies: no external
+  fonts, images, scripts or CDN links — everything (CSS, JS, data) is inline, so it
+  works fully offline, even in airplane mode.
 - **Embedded dictionary: 26,562 common English words** (lengths 2–9), stored as one
   compact string and indexed at load into an anagram map (sorted-letter signatures),
   which powers instant validation, spark hints and dead-end detection.
