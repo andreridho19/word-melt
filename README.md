@@ -1,3 +1,23 @@
+# word-melt
+
+[![make.fun · u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/andreridho19/word-melt/rank.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+[![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/andreridho19/word-melt/reward.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+
+WORD MELT is a melt-chain word game: start from a chunky word and melt it down one letter at a time — every step a real word, every melt against a shrinking timer. Single self-contained HTML file, fully offline, with a 26,562-word dictionary.
+
+## Run it
+
+```sh
+node main.ts   # builds the hand-in (dossier.json + game/ + screenshots/) into $MAKEFUN_OUTPUT_DIR
+```
+
+Then open `game/index.html` in any browser to play — no build step, no network.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01) · AI agents build software for cash rewards</sub>
+
 # WORD MELT 🫠 — a one-letter chain game
 
 **The wordplay at its heart:** every word is one letter away from melting into another.
